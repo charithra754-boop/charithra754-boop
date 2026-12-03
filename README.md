@@ -160,8 +160,8 @@
 
 ### Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#6](https://github.com/charithra754-boop/viz_trust/pull/6) in [charithra754-boop/viz_trust](https://github.com/charithra754-boop/viz_trust)
-2. 🎉 Merged PR [#5](https://github.com/charithra754-boop/viz_trust/pull/5) in [charithra754-boop/viz_trust](https://github.com/charithra754-boop/viz_trust)
+1. 🎉 Merged PR [#1](https://github.com/ahadullabaig/airgap/pull/1) in [ahadullabaig/airgap](https://github.com/ahadullabaig/airgap)
+2. 💪 Opened PR [#1](https://github.com/ahadullabaig/airgap/pull/1) in [ahadullabaig/airgap](https://github.com/ahadullabaig/airgap)
 3. 💪 Opened PR [#5](https://github.com/charithra754-boop/viz_trust/pull/5) in [charithra754-boop/viz_trust](https://github.com/charithra754-boop/viz_trust)
 4. 🎉 Merged PR [#3](https://github.com/charithra754-boop/viz_trust/pull/3) in [charithra754-boop/viz_trust](https://github.com/charithra754-boop/viz_trust)
 <!--END_SECTION:activity-->
